@@ -1,0 +1,15 @@
+{
+  "data_dir": "./data",
+  "model_type": "improved_unet",
+  "init_features": 32,
+  "dropout_rate": 0.2,
+  "epochs": 100,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 15,
+  "weighted_loss": true,
+  "image_size": 224,
+  "num_workers": 4,
+  "output_dir": "./training_results"
+}
